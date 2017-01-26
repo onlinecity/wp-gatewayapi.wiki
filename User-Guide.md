@@ -69,18 +69,18 @@ To summarize, this is what is required:
 2. In the search field at the top right, type "GatewayAPI". The plugin should appear.
 3. Install and activate the plugin.
 
-<img src="http://d.pr/i/Muxa/1N9OaoUL.png" width="40%" style="width: 40%; float: left;"><img src="http://d.pr/i/oJgo/1GP3wI3i.png" width="40%" style="width: 40%; float: right;">
+<img src="http://d.pr/i/Muxa/1N9OaoUL.png" width="48%"> &nbsp; <img src="http://d.pr/i/oJgo/1GP3wI3i.png" width="48%">
 
 ## Setup access credentials
 Once you have installed and activated the plugin, then go to the GatewayAPI Settings page:
 1. Go to "Settings" » "GatewayAPI Settings".
-   <img src="http://d.pr/i/3JJW/2odWRRXw.png" style="width: 50%">
+   <img src="http://d.pr/i/3JJW/2odWRRXw.png" width="50%">
 2. On this page you will be asked for GatewayAPI.com access credentials. Creating an account should be fairly self-explainatory if you just visit GatewayAPI.com.
 3. When you have created the account, then while still on GatewayAPI.com, access the dashboard and go to "Settings" » "API Keys". 
 4. Access credentials has been created automatically for you, so on this page, all you have to do is click the "Key"-icon next to the first row on the page labeled "Automatically created by the system".
    <img src="http://d.pr/i/Ziop/5sOGUqvj.png">
 5. Copy the "Key" from GatewayAPI.com into "OAuth Key" in your WordPress-installation. The same goes for "Secret" which must be copied to "OAuth Secret".
-   <img src="http://d.pr/i/SRHu/4Z9EfCWa.png"  style="width: 75%">
+   <img src="http://d.pr/i/SRHu/4Z9EfCWa.png"  width="75%">
 6. Finally, we would highly recommend enabling the checkbox "Enable sending UI". **All of the following sections assumes that you have enabled this feature!**
    <img src="http://d.pr/i/ml9n/3GMfCRPH.png">
 
@@ -100,10 +100,10 @@ All recipients should be added to at least one group. This way you can easily se
 You can create a new group in two ways:
 
 1. When on the Create/Edit-screen for a recipient, there's a box at the right side, called "Recipient groups". Simply click "Add new recipient group" to create a new group.
-   <img src="http://d.pr/i/zb57/3EX94k2f.png" style="width: 50%">
+   <img src="http://d.pr/i/zb57/3EX94k2f.png" width="50%">
 
 2. By clicking "SMS'es" » "Groups" and fill in the form to the left.
-   <img src="http://d.pr/i/1Qrz/3e2oldIh.png" style="width: 50%">
+   <img src="http://d.pr/i/1Qrz/3e2oldIh.png" width="50%">
 
 ## Adding extra fields to recipients
 By default the plugin supports adding a name, a country code, a phone number and select groups. This is oftentimes not enough. It is therefore possible to add more custom fields to the recipients.
@@ -117,7 +117,7 @@ In order to add a new recipient field:
    - **Field ID** should just be filled with the same name as above [^Field ID]
    - **Description** is a help text where you can type in instructions on what to enter (or not to enter) into the field, when filling out a "Create recipient" form.
    - **Type** is perhaps the most interesting field. Here you can pick what data the field may accept. You can also add "multiple choice"-types, making it possible to force the user to select from a predefined list of options.
-<img src="http://d.pr/i/DnPg/5M5KrL00.png" />
+     <img src="http://d.pr/i/DnPg/5M5KrL00.png" />
 
 5. **Optional step:** If you want to re-arrange the fields, drag the tall button left of the labels. This will rearrange the field - drag it up, to make it come earlier and down to make it come later in the form.
 
@@ -133,12 +133,12 @@ If you have been through all steps above, ie. you have set up the plugin, added 
 1. Go to "SMS'es" » "Create SMS".
 2. To send to one or more of your groups, check off "Use recipient groups". Then you can select groups to send to, from the list which just appeared. The group moves from the left to the right list, to clearly indicate that it has now been seleted.
 3. The number right next to the group names, shows how many recipients are in the group. [^Recipient count in groups]
-<img src="http://d.pr/i/3SGI/3liPMPIq.png">
+    <img src="http://d.pr/i/3SGI/3liPMPIq.png">
 4. To undo adding a group, just click the checkbox again. 
 5. Now write your message.
-   - You can optionally also change the type of SMS, but in most cases the default is fine. In regards to "Sender", then this defaults to the Sender you specified in the "GatewayAPI Settings", if you leave it empty.
-   - You can use "tags" to dynamically insert values from your recipients. This way you can personalize your SMS'es to reflect each recipient.
-<img src="http://d.pr/i/3l0L/5cYQSZ4p.png" />
+    - You can optionally also change the type of SMS, but in most cases the default is fine. In regards to "Sender", then this defaults to the Sender you specified in the "GatewayAPI Settings", if you leave it empty.
+    - You can use "tags" to dynamically insert values from your recipients. This way you can personalize your SMS'es to reflect each recipient.
+      <img src="http://d.pr/i/3l0L/5cYQSZ4p.png" />
 6. When you are finished, use have the following options in the "Send"-box to the right:
     - Just clicking "Send" schedules your SMS for immediate delivery.
     - "Save draft" lets you save the SMS and continue working on it later.
@@ -154,8 +154,8 @@ The plugin supports a very simply copy-paste based approach for importing recipi
 ### Preparing your spreadsheet
 If you need to import a list of recipients from a spreadsheet, then you need to prepare the spreadsheet, by making sure the following columns exist (at least):
 
- * Phone number *without* country code prefix!
- * Country code field [^List of country calling codes]. *If all recipients are from the same country, just add a column where everybody has the same value.*
+* Phone number *without* country code prefix!
+* Country code field [^List of country calling codes]. *If all recipients are from the same country, just add a column where everybody has the same value.*
 
 Each column must start with a row with the column names. The names are not important, but it is important that you don't start right off with recipient data.
 
@@ -174,13 +174,13 @@ To import the spreadsheet:
 4. Open "SMS'es" » "Import recipients".
 5. Focus in the big textarea and simply paste the content.
    - Simply ignore that the columns are not aligned. The plugin will correct this momentarily.
-<img src="http://d.pr/i/COOQ/3zCmEb1r.png" style="width: 75%">
+     <img src="http://d.pr/i/COOQ/3zCmEb1r.png" width="75%">
 6. Click "Analyze data".
 7. On the next screen, you are able to match up the columns from the spreadsheet, with the fields available on each recipient.
-<img src="http://d.pr/i/KJ7y/ah65dwIe.png" style="width: 50%">
+   <img src="http://d.pr/i/KJ7y/ah65dwIe.png" width="50%">
 8. You should also select at least one group which the recipients should be added to.
 9. Click "Import" and wait. This may take a while, depending on the amount of recipients.
-<img src="http://d.pr/i/GdHo/5uC1L2ZY.png" style="width: 50%" />
+   <img src="http://d.pr/i/GdHo/5uC1L2ZY.png" width="50%" />
 
 All of the recipients from your spreadsheet should now exist under "SMS'es" » "Recipients".
 
@@ -211,14 +211,14 @@ If you have completed the above steps, you are now ready to setup the number/key
 4. Toggle the "Yes please, I would like to receive SMS messages.".
 5. Click "Save Changes".
 6. Select and copy the URL in the text field near the bottom of the page.
-<img src="http://d.pr/i/rFZ0/2GkANrhG.png" style="width: 75%">
+   <img src="http://d.pr/i/rFZ0/2GkANrhG.png" width="75%">
 7. Go to GatewayAPI.com and log in to your account (open the dashboard).
 8. Visit gatewayapi.com and click "Settings" » "Web Hooks".
 9. Click "ADD NEW" in the "REST"-section.
-<img src="http://d.pr/i/U3lW/1C5XcZt1.png" style="width: 75%">
+   <img src="http://d.pr/i/U3lW/1C5XcZt1.png" width="75%">
 10. Enter a Unique label. You may write anything to help you identify the connection.
 11. Paste the URL from step 6 into the "Web hook URL"-field.
-<img src="http://d.pr/i/10tj/eRvhFViQ.png" style="width: 75%">
+   <img src="http://d.pr/i/10tj/eRvhFViQ.png" width="75%">
 12. Go to the "Keywords"-tab and select the keywords you want WordPress to handle.
 13. Click "Save" (on "Endpoint settings"-tab).
 
@@ -244,7 +244,7 @@ To generate a shortcode, do the following:
 2. Open the tab "Build Shortcode".
 3. Follow the on-screen instructions.
 4. Select and copy the shortcode from the bottom-most textarea.
-<img src="http://d.pr/i/4jRf/3BdPylGR.png">
+   <img src="http://d.pr/i/4jRf/3BdPylGR.png">
 5. Open any page or post in the WordPress backend.
 6. Paste the shortcode where you want the form on the page.
 
@@ -268,7 +268,7 @@ As the users are only synchronized on change/creation, you will need to do a one
 
 Simply check the "Synchronize all existing users on submit" checkbox and hit "Save Changes".
 
-<img src="http://d.pr/i/kfAE/4le4MC2G.png" style="width: 50%" />
+<img src="http://d.pr/i/kfAE/4le4MC2G.png" width="50%" />
 
 
 # Contact Form 7-integration
@@ -350,4 +350,4 @@ Yes, it says "demo_mode", but everything is working exactly as it should - the o
 # Any feedback?
 Do you have any feedback to this manual or the plugin in general? Any great ideas for improvement, missing features, spotted a really annoying typo etc.? Then please don't hesitate to get in touch with us!
 
-Send us a mail at support@gatewayapi.com or use the chat widget on GatewayAPI.com. We're on at most hours of the day and on most days.
+# Send us a mail at support@gatewayapi.com or use the chat widget on GatewayAPI.com. We're on at most hours of the day and on most days.
