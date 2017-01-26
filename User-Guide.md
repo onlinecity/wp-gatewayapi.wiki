@@ -69,7 +69,7 @@ To summarize, this is what is required:
 2. In the search field at the top right, type "GatewayAPI". The plugin should appear.
 3. Install and activate the plugin.
 
-<img src="http://d.pr/i/oJgo/1GP3wI3i.png" style="width: 40%; float: right;"><img src="http://d.pr/i/Muxa/1N9OaoUL.png" style="width: 40%; float: left;"><div style="clear: both"></div>
+<img src="http://d.pr/i/Muxa/1N9OaoUL.png" width="40%" style="width: 40%; float: left;"><img src="http://d.pr/i/oJgo/1GP3wI3i.png" width="40%" style="width: 40%; float: right;">
 
 ## Setup access credentials
 Once you have installed and activated the plugin, then go to the GatewayAPI Settings page:
