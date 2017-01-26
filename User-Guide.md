@@ -74,15 +74,19 @@ To summarize, this is what is required:
 ## Setup access credentials
 Once you have installed and activated the plugin, then go to the GatewayAPI Settings page:
 1. Go to "Settings" » "GatewayAPI Settings".
-   <img src="http://d.pr/i/3JJW/2odWRRXw.png" width="50%">
+
+<img src="http://d.pr/i/3JJW/2odWRRXw.png" width="50%">
 2. On this page you will be asked for GatewayAPI.com access credentials. Creating an account should be fairly self-explainatory if you just visit GatewayAPI.com.
 3. When you have created the account, then while still on GatewayAPI.com, access the dashboard and go to "Settings" » "API Keys". 
 4. Access credentials has been created automatically for you, so on this page, all you have to do is click the "Key"-icon next to the first row on the page labeled "Automatically created by the system".
-   <img src="http://d.pr/i/Ziop/5sOGUqvj.png">
+
+<img src="http://d.pr/i/Ziop/5sOGUqvj.png">
 5. Copy the "Key" from GatewayAPI.com into "OAuth Key" in your WordPress-installation. The same goes for "Secret" which must be copied to "OAuth Secret".
-   <img src="http://d.pr/i/SRHu/4Z9EfCWa.png"  width="75%">
+
+<img src="http://d.pr/i/SRHu/4Z9EfCWa.png"  width="75%">
 6. Finally, we would highly recommend enabling the checkbox "Enable sending UI". **All of the following sections assumes that you have enabled this feature!**
-   <img src="http://d.pr/i/ml9n/3GMfCRPH.png">
+
+<img src="http://d.pr/i/ml9n/3GMfCRPH.png">
 
 # Working with the backend
 ## Creating recipients from WordPress
