@@ -1,1 +1,1 @@
-Welcome to the wp-gatewayapi wiki!
+Please see the "[User Guide](User-Guide)" for more information.
