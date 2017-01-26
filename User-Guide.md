@@ -1,9 +1,6 @@
----
-User guide for GatewayAPI Plugin for WordPress
-Plugin version: 1.3.4
----
+# User guide for GatewayAPI Plugin for WordPress
+#### Plugin version: 1.3.4
 
-[TOC]
 
 # Introduction
 This manual is intended for anyone who wants to send and/or receive SMS'es from their WordPress-installation, and who has administrative privileges over the installation.
