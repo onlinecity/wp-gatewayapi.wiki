@@ -1,5 +1,4 @@
-# User guide for GatewayAPI Plugin for WordPress
-#### Plugin version: 1.3.4
+#### Guide for plugin version: 1.4.0
 
 
 # Introduction
