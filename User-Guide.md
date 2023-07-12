@@ -326,7 +326,7 @@ Simply check the "Synchronize all existing users on submit" checkbox and hit "Sa
 
 ## Complete example using Advanced Custom Fields
 
-If you install the [[Advanced Custom Fields-plugin](https://wordpress.org/plugins/advanced-custom-fields/)](https://wordpress.org/plugins/advanced-custom-fields/), then you can easily create/work with the required extra meta fields on the user. For instance, you could create the following fields on the "User Form"-pages:
+If you install the [Advanced Custom Fields-plugin](https://wordpress.org/plugins/advanced-custom-fields/), then you can easily create/work with the required extra meta fields on the user. For instance, you could create the following fields on the "User Form"-pages:
 
 ![CleanShot 2023-07-12 at 11 38 23@2x](https://github.com/onlinecity/wp-gatewayapi/assets/629954/b11a3797-b690-4feb-aa0a-e3d5aa4f1add)
 
